@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting...</title>
+    <script>
+      // 👇 Replace these URLs with your actual store links
+      const playStoreURL = "https://play.google.com/store/apps/details?id=com.iykons.iyvault";
+      const appStoreURL = "https://apps.apple.com/lk/app/iy-vault/id6740053905";
+      
+
+      // Device detection
+      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/android/i.test(userAgent)) {
+        window.location.href = playStoreURL;
+      } else if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        window.location.href = appStoreURL;
+      } else {
+        window.location.href = webURL;
+      }
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to your app...</p>
+  </body>
+</html>
